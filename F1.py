@@ -53,7 +53,7 @@ def f1():
         green.forward(random.randint(0,1))
         yellow.forward(random.randint(0,1))
         #These are needed for smooth animation
-        if red.xcor() > finish or blue.xcor() > finish or green.xcor() > finish or yellow.xcor() > finish:
+        if red.xcor() >= finish or blue.xcor() >= finish or green.xcor() >= finish or yellow.xcor() >= finish:
           x = False 
         else:
           x = True
